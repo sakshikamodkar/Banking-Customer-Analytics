@@ -191,6 +191,6 @@ jupyter notebook
 
 **Sakshi Kamodkar**
 
-Computer Engineering | Data Analytics | Business Intelligence
+Computer Engineering | Data Analytics 
 
 **Skills:** Python | SQL | Power BI | Excel | Data Visualization | DAX
